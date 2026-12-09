@@ -167,9 +167,9 @@ const DetalleProyecto = () => {
                 )
               ) : (
                 <img 
-                  src={p.imagenUrl || `/proyectos/${p.id}.png`} 
+                  src={p.imagenDetalleUrl || p.imagenUrl || `/proyectos/${p.id}.png`} 
                   alt={p.titulo} 
-                  className="w-full h-auto object-cover" 
+                  className="w-full h-auto max-h-[75vh] object-contain" 
                   onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80'; }} 
                 />
               )}

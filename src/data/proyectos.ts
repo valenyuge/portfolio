@@ -13,6 +13,7 @@ export interface Proyecto {
   urlExterna: string;
   videoUrl?: string;
   imagenUrl?: string;
+  imagenDetalleUrl?: string;
   canvaUrl?: string;
   figmaUrl?: string;
   bitacoraUrl?: string;
@@ -183,6 +184,7 @@ export const proyectos: Proyecto[] = [
       categoria: 'Web',
       urlExterna: "https://oniria2026.github.io/Vagari/",
       imagenUrl: "/proyectos/oniria.png",
+      imagenDetalleUrl: "/proyectos/oniria-detalle.png",
       enProceso: true
     },
     {
@@ -199,5 +201,35 @@ export const proyectos: Proyecto[] = [
       categoria: 'Web',
       urlExterna: "https://valenyuge.github.io/Maquetacion/index.html",
       imagenUrl: "/proyectos/club-tolosano.png"
+    },
+    {
+      id: "mapping-aquiles",
+      titulo: "Mapping Interactivo: Mito de Aquiles",
+      titulo_en: "Interactive Mapping: Myth of Achilles",
+      fechaInicio: "2026-09",
+      fechaFin: "2026-11",
+      descripcion: "Software de projection mapping en Processing controlado vía OSC desde JavaScript, con calibración física sobre objetos en escena en tiempo real.",
+      descripcion_en: "Projection mapping software in Processing controlled via OSC from JavaScript, with real-time physical calibration onto staged objects.",
+      contenidoLargo: "Desarrollo de una aplicación de projection mapping interactivo en Processing, calibrada físicamente sobre los objetos montados en escena mediante un editor de polígonos y vértices en tiempo real. El sistema funciona de forma secuencial a partir de un puntero en JavaScript que captura el movimiento desde un teléfono vía ZIGSIM y se comunica por OSC, permitiendo disparar y ordenar la proyección según dónde apunte el usuario. El proyecto destaca por la integración directa entre el desarrollo de software, la calibración física en sala y la interacción en tiempo real.",
+      contenidoLargo_en: "Development of an interactive projection mapping application in Processing, physically calibrated onto staged objects using a real-time polygon and vertex editor. The system operates sequentially from a JavaScript pointer that captures motion from a smartphone via ZIGSIM and communicates over OSC, allowing projections to be triggered and sequenced based on where the user points. The project stands out for the direct integration between software development, on-site physical calibration, and real-time interaction.",
+      tecnologias: ["Processing", "JavaScript", "OSC", "Projection Mapping", "Node.js"],
+      categoria: 'Multimedia',
+      urlExterna: "",
+      imagenUrl: ""
+    },
+    {
+      id: "aislin-ruya",
+      titulo: "Aislin Ruya: Instalación Interactiva",
+      titulo_en: "Aislin Ruya: Interactive Installation",
+      fechaInicio: "2026-04",
+      fechaFin: "2026-07",
+      descripcion: "Instalación física multisensorial centrada en un teléfono antiguo, con lógica en Arduino, iluminación NeoPixel reactiva y sistema de audio dual.",
+      descripcion_en: "Multisensory physical installation centered on a vintage telephone, powered by Arduino logic, reactive NeoPixel lighting, and a dual audio system.",
+      contenidoLargo: "Desarrollo del software de control y colaboración en el armado de hardware para una instalación física multisensorial centrada en un teléfono antiguo. Programé la lógica en Arduino integrando un sensor de proximidad PIR, un encoder rotatorio vinculado al disco de marcado, un anillo LED NeoPixel de 24 píxeles y dos módulos reproductores DFPlayer Mini para gestionar de forma independiente el audio ambiente y el auricular telefónico. El proyecto destaca por la sincronización en tiempo real entre sensores físicos, iluminación reactiva y narrativa sonora inmersiva.",
+      contenidoLargo_en: "Development of the control software and hardware assembly collaboration for a multisensory physical installation centered around a vintage telephone. I programmed the Arduino logic integrating a PIR proximity sensor, a rotary encoder linked to the rotary dial, a 24-pixel NeoPixel LED ring, and two DFPlayer Mini modules to independently manage ambient audio and the handset speaker. The project stands out for its real-time synchronization between physical sensors, reactive lighting, and immersive sound storytelling.",
+      tecnologias: ["Arduino", "C++", "Electrónica", "NeoPixel", "Sensores"],
+      categoria: 'Multimedia',
+      urlExterna: "",
+      imagenUrl: ""
     }
   ];
