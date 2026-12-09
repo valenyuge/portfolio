@@ -231,5 +231,20 @@ export const proyectos: Proyecto[] = [
       categoria: 'Multimedia',
       urlExterna: "",
       imagenUrl: ""
+    },
+    {
+      id: "vagari-instalacion",
+      titulo: "Vagari: Instalación Interactiva 2x2",
+      titulo_en: "Vagari: 2x2 Interactive Installation",
+      fechaInicio: "2026-09",
+      fechaFin: "2026-11",
+      descripcion: "Instalación espacial interactiva de 2×2 m con proyecciones, detección NFC/RFID en ESP32, iluminación RGB y mapeo en TouchDesigner vinculado a sonido y visuales.",
+      descripcion_en: "2×2 m interactive spatial installation featuring projections, NFC/RFID detection on ESP32, RGB lighting, and TouchDesigner mapping linked to sound and visuals.",
+      contenidoLargo: "Desarrollo íntegro del software de control y mapeo en TouchDesigner, diseño y armado de electrónica en dupla, y participación grupal en el montaje y organización de una instalación espacial interactiva de 2×2 m para el evento Vagari de Grupo Oniria. Programé en solitario el firmware del ESP32 para gestionar cuatro lectores RFID/NFC y controlar tiras LED RGB mediante MOSFETs, enviando señales OSC hacia TouchDesigner para realizar el mapeo y vincular cada tag NFC con su respectiva proyección y sonido. El proyecto se completó con detección de movimiento por Kinect sobre la proyección y la puesta en escena física del espacio junto al equipo.",
+      contenidoLargo_en: "Full development of the control and mapping software in TouchDesigner, electronics design and assembly in pairs, and group participation in the setup and organization of a 2×2 m interactive spatial installation for Grupo Oniria's Vagari event. I solely programmed the ESP32 firmware to manage four RFID/NFC readers and control RGB LED strips via MOSFETs, sending OSC signals to TouchDesigner to handle mapping and link each NFC tag with its corresponding projection and audio. The project was completed with Kinect motion detection over the projection and the physical staging of the space alongside the team.",
+      tecnologias: ["TouchDesigner", "ESP32", "OSC", "RFID/NFC", "Kinect"],
+      categoria: 'Multimedia',
+      urlExterna: "",
+      imagenUrl: ""
     }
   ];
