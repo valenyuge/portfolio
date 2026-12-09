@@ -214,7 +214,8 @@ export const proyectos: Proyecto[] = [
       tecnologias: ["Processing", "JavaScript", "OSC", "Projection Mapping", "Node.js"],
       categoria: 'Multimedia',
       urlExterna: "",
-      imagenUrl: ""
+      videoUrl: "/proyectos/mitoaquiles.mp4",
+      imagenUrl: "/proyectos/mapping-aquiles.png"
     },
     {
       id: "aislin-ruya",
