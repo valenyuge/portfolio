@@ -230,7 +230,7 @@ export const proyectos: Proyecto[] = [
       tecnologias: ["Arduino", "C++", "Electrónica", "NeoPixel", "Sensores"],
       categoria: 'Multimedia',
       urlExterna: "",
-      imagenUrl: ""
+      imagenUrl: "/proyectos/aislin-ruya.jpg"
     },
     {
       id: "vagari-instalacion",
@@ -245,6 +245,6 @@ export const proyectos: Proyecto[] = [
       tecnologias: ["TouchDesigner", "ESP32", "OSC", "RFID/NFC", "Kinect"],
       categoria: 'Multimedia',
       urlExterna: "",
-      imagenUrl: ""
+      imagenUrl: "/proyectos/vagari-instalacion.png"
     }
   ];
