@@ -175,7 +175,7 @@ export const proyectos: Proyecto[] = [
       titulo: "Oniria - Vagari",
       titulo_en: "Oniria - Vagari",
       fechaInicio: "2026-09",
-      fechaFin: "2026-10",
+      fechaFin: "2026-11",
       descripcion: "Experiencia web interactiva e inmersiva desarrollada para Grupo Oniria.",
       descripcion_en: "Interactive and immersive web experience developed for Grupo Oniria.",
       contenidoLargo: "Desarrollo de la plataforma web interactiva Vagari para Grupo Oniria. La experiencia cuenta con una cuidada dirección de arte, navegación fluida, animaciones dinámicas con Framer Motion, diseño responsivo optimizado con TailwindCSS y arquitectura en React.",
@@ -184,8 +184,7 @@ export const proyectos: Proyecto[] = [
       categoria: 'Web',
       urlExterna: "https://oniria2026.github.io/Vagari/",
       imagenUrl: "/proyectos/oniria.png",
-      imagenDetalleUrl: "/proyectos/oniria-detalle.png",
-      enProceso: true
+      imagenDetalleUrl: "/proyectos/oniria-detalle.png"
     },
     {
       id: "club-tolosano",
