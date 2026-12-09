@@ -180,7 +180,7 @@ const GrillaProyectos = ({ proyectos }: { proyectos: Proyecto[] }) => {
             </h2>
 
             {/* Descripción en Geist */}
-            <p className="font-geist text-[#A39E93] text-sm mb-6 leading-relaxed line-clamp-2">
+            <p className="font-geist text-[#A39E93] text-sm mb-6 leading-relaxed line-clamp-2 group-hover:line-clamp-none transition-all duration-300">
               {i18n.language.startsWith('es') ? p.descripcion : (p.descripcion_en || p.descripcion)}
             </p>
 
